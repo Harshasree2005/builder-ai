@@ -28,7 +28,7 @@ const AuthPage = ({mode}) => {
             }else{
                 await register(name,email,password)
             }
-            nagivate("/")
+            navigate("/")
         }catch(error){
             setError(error.message || (mode ==="login" ? "Invalid email or password" : "Registration failed"));
         }finally{
